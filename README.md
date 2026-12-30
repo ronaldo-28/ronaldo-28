@@ -6,7 +6,6 @@
   The following comments explain each section so you can understand
   and modify the content as needed.
 -->
-
 ## 👨‍💻 About Me
 
 <!-- Introduction section with a brief personal bio. -->
